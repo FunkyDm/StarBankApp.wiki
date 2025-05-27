@@ -1,3 +1,4 @@
+[Общее описание проекта](https://github.com/FunkyDm/StarBankApp/blob/main/README.md)
+
 [Функциональные и нефункциональные требования к проекту](https://github.com/FunkyDm/StarBankApp/wiki/Функциональные-и-нефункциональные-требования-к-проекту)
 
-[Общее описание проекта](https://github.com/FunkyDm/StarBankApp/blob/main/README.md)
